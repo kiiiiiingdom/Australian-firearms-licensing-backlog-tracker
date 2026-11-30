@@ -15,10 +15,10 @@
         "key": "VIC",
         "label": "VIC · new licence",
         "series": "new_firearm_licence_application",
-        "backlog_age_days": 126,
-        "metric_date": "2026-11-23",
+        "backlog_age_days": 125,
+        "metric_date": "2026-11-30",
         "source_url": "https://www.police.vic.gov.au/firearms-licensing",
-        "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+        "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
       }
     ],
     "renewal": [
@@ -36,9 +36,9 @@
         "label": "VIC · renewal",
         "series": "firearm_licence_renewal_application",
         "backlog_age_days": 87,
-        "metric_date": "2026-11-23",
+        "metric_date": "2026-11-30",
         "source_url": "https://www.police.vic.gov.au/firearms-licensing",
-        "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+        "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
       }
     ],
     "pta": [
@@ -55,10 +55,10 @@
         "key": "VIC",
         "label": "VIC · online PTA",
         "series": "online_permit_to_acquire",
-        "backlog_age_days": 17,
-        "metric_date": "2026-11-23",
+        "backlog_age_days": 14,
+        "metric_date": "2026-11-30",
         "source_url": "https://www.police.vic.gov.au/firearms-licensing",
-        "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+        "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
       }
     ]
   },
@@ -211,6 +211,13 @@
             "processing_date": "2026-07-20",
             "source_url": "https://www.police.vic.gov.au/firearms-licensing",
             "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+          },
+          {
+            "date": "2026-11-30",
+            "backlog_age_days": 125,
+            "processing_date": "2026-07-28",
+            "source_url": "https://www.police.vic.gov.au/firearms-licensing",
+            "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
           }
         ]
       }
@@ -328,6 +335,13 @@
             "processing_date": "2026-08-28",
             "source_url": "https://www.police.vic.gov.au/firearms-licensing",
             "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+          },
+          {
+            "date": "2026-11-30",
+            "backlog_age_days": 87,
+            "processing_date": "2026-09-04",
+            "source_url": "https://www.police.vic.gov.au/firearms-licensing",
+            "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
           }
         ]
       }
@@ -445,6 +459,13 @@
             "processing_date": "2026-11-06",
             "source_url": "https://www.police.vic.gov.au/firearms-licensing",
             "evidence_path": "evidence/VIC/2026-11-23/processing-status-2026-11-23.txt"
+          },
+          {
+            "date": "2026-11-30",
+            "backlog_age_days": 14,
+            "processing_date": "2026-11-16",
+            "source_url": "https://www.police.vic.gov.au/firearms-licensing",
+            "evidence_path": "evidence/VIC/2026-11-30/processing-status-2026-11-30.txt"
           }
         ]
       }
