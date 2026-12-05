@@ -1,0 +1,37 @@
+# OFFICIAL SOURCE EVIDENCE EXTRACT - SAPOL processing status
+jurisdiction: SA
+observation_date: 2026-12-05
+observation_timezone: Australia/Adelaide
+capture_utc_date: 2026-12-05
+source_updated_date: 2026-12-04
+metric_date: 2026-12-04 (official table update date)
+metric_type: processing_date
+series: firearms_licence_application; firearms_licence_renewal; permit_to_acquire
+source_title: SAPOL - Status of my application
+source_url: https://www.police.sa.gov.au/services-and-events/firearms-and-weapons/status-of-my-application
+source_kind: police
+evidence_status: verified
+capture_method: directly opened the original official status page and inspected its three processing-date cells and explicit update date; search results were only leads. An earlier reader view still exposed 27 November, so that older view was not used to establish the new snapshot. The subsequent direct original-page read explicitly showed 04 December 2026 and the cells below.
+snapshot_reference: minimum factual cells and original scope/calculation notes only
+sha256: not applicable; no source binary stored
+
+## Minimum original factual cells
+Firearms licence application | 28 April 2026
+Firearms licence renewals | 03 November 2026
+Permits to acquire a firearm | 13 October 2026
+
+## Independent source summary and limitations
+The official table is explicitly updated 4 December 2026. Its heading concerns applications submitted on and after each listed date. It provides an indication of progress, not a statement that every earlier application has completed. No online/manual channel split is published, and none is inferred. Actual retrieval on 5 December is separate from the 4 December official snapshot.
+
+## Adjacent same-series calculations
+Compare only with the preserved official snapshot dated 27 November, over seven actual calendar days in each existing series:
+- New licence: published application date remains 28 April; date advance 0 days, queue-date lag 220 days, speed ratio 0.0000, lag change +7 days.
+- Renewal: 29 October to 3 November; date advance 5 days, queue-date lag 31 days, speed ratio 0.7143, lag change +2 days.
+- PTA: 12 October to 13 October; date advance 1 day, queue-date lag 52 days, speed ratio 0.1429, lag change +6 days.
+The unchanged new-licence date is a single observed interval, not proof of zero completed work or a permanent stall. No missing weeks are interpolated. These are project calculations from the two official snapshots, not official means, completed-case volumes, staff efficiency or individual notification predictions. No interval-specific cause is stated. The unrecovered 16 October lead remains excluded.
+
+## Attribution and reuse
+Source: South Australia Police. Based on: South Australia Police material. Existing conditional SAPOL site terms and document-specific exceptions/review remain applicable. Only necessary factual date cells and original analysis are retained; no whole page, image or open-licence/complete human clearance claim is added.
+
+## Privacy
+No applicant-specific anchor, private correspondence, application reference or personal staff detail is included.
