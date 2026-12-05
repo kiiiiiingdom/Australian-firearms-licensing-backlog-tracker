@@ -1,0 +1,32 @@
+# OFFICIAL SOURCE EVIDENCE EXTRACT
+jurisdiction: VIC
+observation_date: 2026-11-30
+observation_timezone: Australia/Adelaide
+capture_utc_date: 2026-11-30
+source_updated_date: 2026-11-30
+metric_date: 2026-11-30
+metric_type: processing_date
+series: new_firearm_licence_application; firearm_licence_renewal_application; online_permit_to_acquire; manual_permit_to_acquire; import_permit
+source_title: Firearms licensing
+source_url: https://www.police.vic.gov.au/firearms-licensing
+source_kind: police
+evidence_status: verified
+capture_method: directly opened the original Victoria Police production page and inspected the five labelled category/channel date cells and explicit update notice; no search snippet, preproduction copy, handoff or user transcription substituted
+snapshot_reference: minimal factual cells and original notes only; no full page or binary stored
+sha256: not applicable; no binary stored
+
+## Minimum original date cells
+Last updated 30 November 2026
+new_firearm_licence_application: 28 July 2026
+firearm_licence_renewal_application: 04 September 2026
+online_permit_to_acquire: 16 November 2026
+manual_permit_to_acquire: 16 November 2026
+import_permit: 18 November 2026
+
+## Original scope and calculations
+Official indicative processing table updated 30 November 2026, retrieved 30 November in both UTC and Australia/Adelaide. Compare only with the adjacent preserved 23 November snapshot over seven actual calendar days in the same series. Online PTA, manual PTA and import permits remain distinct, including where current PTA dates coincide. Complex/suitability cases may take longer; the separate up-to-28-days PTA advisory is not an observed mean or guarantee. Queue-date lag is not individual waiting time, completed-case volume or staff efficiency. No missing-week interpolation, interval-specific cause or personal completion/first-letter forecast.
+
+Official metric/update date and retrieval are both 30 November, but are retained as different fields. The previous official date is 23 November. New/renewal/online/manual/import processing dates advance 8/7/10/7/12 calendar days over seven actual days. Current lags are 125/87/14/14/12; speed ratios 1.1429/1.0000/1.4286/1.0000/1.7143; lag changes -1/0/-3/0/-5. Date subtraction and prior-lag identities were independently checked before this extract was saved. The national PTA comparator continues to select online PTA; coinciding current dates do not merge the two PTA series. No historical week is inserted or overwritten.
+
+## Attribution, rights and privacy
+Victoria Police, Firearms licensing. Existing Victoria Police pending/document-specific reuse conditions remain explicit; no verified host-wide open licence or completed human rights clearance is claimed. Only necessary factual date cells and independently authored notes are retained. No whole page, PDF, imagery, signature, applicant identifier, personal correspondence or private staff details are saved.

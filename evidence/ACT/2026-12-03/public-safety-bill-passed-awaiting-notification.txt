@@ -1,0 +1,29 @@
+# OFFICIAL SOURCE EVIDENCE EXTRACT - ACT Public Safety bill progress
+jurisdiction: ACT
+observation_date: 2026-12-03
+observation_timezone: Australia/Adelaide
+capture_utc_date: 2026-12-03
+source_updated_date: 2026-12-03 (register footer; 15:34:50 AEST as printed)
+metric_date: 2026-12-02 (official passage event)
+metric_type: workflow_policy
+series: firearms_public_safety_bill_progress
+source_title: Firearms (Public Safety) Amendment Bill 2026 | Bills
+source_url: https://www.legislation.act.gov.au/b/db_73940
+source_kind: official legislative register
+evidence_status: verified
+capture_method: directly opened the original bill register and inspected status, Bill progress table, explanatory-statement listing and update footer; no search snippet or third-party account substituted
+snapshot_reference: minimal status/event-date extract and original notes only
+sha256: not applicable; no source binary stored
+
+## Minimum exact official event line
+Passed (Act awaiting notification) | 2 December 2026
+
+## Independent factual summary and limits
+The official register now labels the Public Safety bill as passed and dates that event to 2 December. The footer states 3 December 2026 15:34:50 AEST, and actual retrieval is 3 December UTC/Adelaide. These dates have different meanings. No timezone offset or conversion is inferred from the footer. The register's amended-in-Assembly entry does not give a separate event date; no missing day is supplied.
+
+The page lists a supplementary explanatory statement dated 2 December as presented with Government amendments. Its linked HTML view exposed only a loading shell; it was not used to verify the amendments' substance. This extract establishes legislative progress, not final legal text, notification, commencement, currently available powers, a newly commenced eligibility rule or processing improvement. No backlog, staffing, throughput or individual application estimate is inferred. All queue-derived fields remain blank.
+
+Preserve older before-Assembly descriptions as historical snapshots. This is the Public Safety bill db_73940, distinct from Firearm Prohibition Orders Act A2026-19 and that Act's provision-specific future commencement. The register-wide planned website outage is not a firearms application portal or registry back-office closure and is not added as a licensing-service policy.
+
+## Attribution, reuse and privacy
+ACT Government, ACT Legislation Register; approved register under the Legislation Act 2001 (ACT). The all-rights-reserved footer and existing restricted/document-specific review status remain explicit. No host-wide open licence or completed human rights clearance is claimed. Only the minimal factual event fragment and original notes are retained; no whole bill, explanatory statement, table, crest, image, signature, private employee detail or applicant information is copied.

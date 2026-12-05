@@ -1,0 +1,30 @@
+# OFFICIAL SOURCE EVIDENCE EXTRACT
+jurisdiction: QLD
+observation_date: 2026-12-02
+observation_timezone: Australia/Adelaide
+capture_utc_date: 2026-12-02
+source_updated_date: not stated
+metric_date: 2026-11-29
+metric_type: average_processing_weeks; average_processing_days
+series: new_licence_online; permit_to_acquire_online
+source_title: Weapons Licensing
+source_url: https://www.police.qld.gov.au/units/weapons-licensing
+source_kind: police
+evidence_status: verified
+capture_method: directly opened the original QPS production page and checked the explicit online-average as-at heading and both labelled figures; no search snippet, handoff, user transcription or preproduction copy substituted
+snapshot_reference: minimal exact metric lines and original scope notes only; no full page or binary stored
+sha256: not applicable; no binary stored
+
+## Minimal original metric lines
+New licence applications - 19 weeks
+Permit to acquire applications - 22 days
+
+## Original date, scope and comparison notes
+The heading expressly identifies average ONLINE application timeframes as at 29 November 2026. This is the metric date, not a separate page-update or retrieval date. No distinct webpage-update day is stated, so source_updated_date remains blank. Actual retrieval was 2 December in both UTC and Australia/Adelaide.
+
+The preceding preserved online means are 19 weeks new and 26 days PTA as at 22 November. The new-licence mean is unchanged; the PTA mean is four days lower in its native unit. These are newly dated official averages. The source does not establish the same applicant cohort, the distribution of individual completion times or that the change measures queue speed, completed volumes or staff efficiency. No processing-date or queue-derived values are populated. Manual, renewal and import processing times and personal completion dates are not inferred.
+
+The already preserved 8-9 December WAO/Online Licence Verification scheduled-maintenance notice is separate. It is not duplicated or used to explain the average change, assume a back-office shutdown or extend applicant deadlines. Its timezone remains unstated.
+
+## Attribution, rights and privacy
+Queensland Police Service, Weapons Licensing. Existing QPS conditional CC BY 4.0 notice and individual-document exceptions remain applicable; completed human document-specific reuse review is not claimed. Only necessary factual fragments and original notes are preserved. No whole page/PDF, imagery, signature, private staff detail, applicant identifier or correspondence is retained.
